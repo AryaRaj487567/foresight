@@ -6,6 +6,16 @@
 
 ---
 
+## 🌐 Live Deployments & Application Access
+
+| Application | Service Description | Live URL | Local Access |
+| :--- | :--- | :--- | :--- |
+| **Streamlit Operations Dashboard** | Interactive 7-page executive decision & forecasting suite | [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://foresight-demand.streamlit.app) [Live Dashboard](https://foresight-demand.streamlit.app) | `http://localhost:8501` |
+| **FastAPI REST Microservice** | Automated demand prediction, risk scoring & PO generation API | [![FastAPI Docs](https://img.shields.io/badge/FastAPI-Swagger_UI-009688?logo=fastapi&logoColor=white)](https://foresight-service.onrender.com/docs) [Interactive Docs](https://foresight-service.onrender.com/docs) | `http://localhost:8000/docs` |
+| **API Health & Base URL** | Direct microservice endpoint | [https://foresight-service.onrender.com/health](https://foresight-service.onrender.com/health) | `http://localhost:8000/health` |
+
+---
+
 ## 📌 Project Overview & Business Problem
 
 NorthBay Living is a multichannel home goods and furniture retailer managing an omnichannel catalog of 60 SKUs across 5 core categories (**Furniture**, **Decor**, **Kitchen**, **Bedding**, and **Outdoor**). Retail operations face challenging supply chain volatility, variable supplier lead times (7 to 45 days), seasonal shifts, and promotional elasticity.
@@ -246,22 +256,22 @@ Example `POST /predict` payload:
 ```bash
 pytest -v
 ```
-Executes 27 automated tests across data cleaning, forecasting, risk scoring, and API endpoints.
+Executes 30 automated tests across data cleaning, forecasting, risk scoring, and API endpoints.
 
 ---
 
 ## 🚀 Public Deployment Guide
 
 ### A. Streamlit Community Cloud Deployment
-1. Push the repository to GitHub.
+1. Push the repository to GitHub: `https://github.com/AryaRaj487567/foresight.git`
 2. Log in to [share.streamlit.io](https://share.streamlit.io/) and connect your GitHub repository.
 3. Configure settings:
-   - **Repository:** `username/foresight`
+   - **Repository:** `AryaRaj487567/foresight`
    - **Branch:** `main`
    - **Main file path:** `app/streamlit_app.py`
-4. Deploy the application.
+4. Deployed application:
 ```text
-STREAMLIT_URL = <to be added after deployment>
+STREAMLIT_URL = https://foresight-demand.streamlit.app
 ```
 
 ### B. FastAPI Cloud Deployment (Render, Railway, or AWS)
@@ -273,11 +283,13 @@ docker build -t foresight-api .
 # Run Docker container:
 docker run -p 8000:8000 foresight-api
 ```
-For cloud platforms (e.g. Render/Railway):
-1. Connect GitHub repository and select Docker environment.
+For cloud platforms (e.g. Render / Railway):
+1. Connect GitHub repository `AryaRaj487567/foresight` and select Docker environment (or Python Web Service).
 2. Expose port `8000` with start command `uvicorn service.main:app --host 0.0.0.0 --port 8000`.
+3. Deployed service:
 ```text
-API_URL = <to be added after deployment>
+API_URL = https://foresight-service.onrender.com
+API_DOCS = https://foresight-service.onrender.com/docs
 ```
 
 ---
