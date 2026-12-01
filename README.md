@@ -10,7 +10,7 @@
 
 | Application | Service Description | Live URL | Local Access |
 | :--- | :--- | :--- | :--- |
-| **Streamlit Operations Dashboard** | Interactive 7-page executive decision & forecasting suite | [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://foresight-demand.streamlit.app) [Live Dashboard](https://foresight-demand.streamlit.app) | `http://localhost:8501` |
+| **Streamlit Operations Dashboard** | Interactive 7-page executive decision & forecasting suite | [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://foresight-7by7nwep5uyzadbew3cvud.streamlit.app) [Live Dashboard](https://foresight-7by7nwep5uyzadbew3cvud.streamlit.app) | `http://localhost:8501` |
 | **FastAPI REST Microservice** | Automated demand prediction, risk scoring & PO generation API | [![FastAPI Docs](https://img.shields.io/badge/FastAPI-Swagger_UI-009688?logo=fastapi&logoColor=white)](https://foresight-service.onrender.com/docs) [Interactive Docs](https://foresight-service.onrender.com/docs) | `http://localhost:8000/docs` |
 | **API Health & Base URL** | Direct microservice endpoint | [https://foresight-service.onrender.com/health](https://foresight-service.onrender.com/health) | `http://localhost:8000/health` |
 
